@@ -1,0 +1,10 @@
+phoenixshell
+*.o
+*.out
+*.log
+*.core
+core
+.DS_Store
+.vscode/
+__pycache__/
+.pytest_cache/
